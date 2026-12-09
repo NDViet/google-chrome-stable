@@ -3,7 +3,7 @@ matrix:
     '159':
       CHROME_VERSION: google-chrome-stable=159.0.8154.58-1
       CHROME_PACKAGE_VERSION: 159.0.8154.58-1
-      CHROME_PLATFORMS: linux/amd64
+      CHROME_PLATFORMS: linux/amd64,linux/arm64
     '158':
       CHROME_VERSION: google-chrome-stable=158.0.8127.107-1
       CHROME_PACKAGE_VERSION: 158.0.8127.107-1
